@@ -2,6 +2,6 @@
   "versionCode": 6,
   "versionName": "2.4.0",
   "apk": "https://github.com/taslim19/ai-meter-android/releases/latest/download/AI-Meter.apk",
-  "sha256": "10b041752c373c22d8ab7c6a4b83cc2e0f70e3980336e3234d19258566f61cee",
-  "notes": "Sign in with ChatGPT inside the app. If the phone's resolver cannot find auth.openai.com, the app now resolves it over DNS-over-HTTPS and connects to that address with normal certificate checks."
+  "sha256": "23d4e6d3f72aa83798b98d1e7d3b6ee6bbe06977f691a9ac0753796815f298a0",
+  "notes": "Sign in with ChatGPT inside the app. If the phone's resolver cannot find auth.openai.com, the app resolves it over DNS-over-HTTPS and connects with normal certificate checks."
 }
