@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "2.5.0",
+  "versionCode": 8,
+  "versionName": "3.0.0",
   "apk": "https://github.com/taslim19/ai-meter-android/releases/latest/download/AI-Meter.apk",
-  "sha256": "56ee36e66a773442359350f67c3f994473106eddccbf21d96e105de90b66f25a",
-  "notes": "Usage now reads the live limit numbers (ChatGPT changed where it reports them). Updates download over secure DNS as well, so a filtered resolver no longer blocks them."
+  "sha256": "ff127bb2d519aac5b5efa36d7f8343f2cc084f255f017fce96ba894f79792495",
+  "notes": "Floating bottom bar, real home-screen widget, and the launcher icon now shows live usage."
 }
