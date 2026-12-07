@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "3.3.0",
+  "versionCode": 13,
+  "versionName": "3.4.0",
   "apk": "https://github.com/taslim19/ai-meter-android/releases/latest/download/AI-Meter.apk",
-  "sha256": "fe2c1c2eed94b4b47419a281b590ae13b3b42e0dd04b8567ab550782439ac0e9",
-  "notes": "Fixes the update that left a second AI Meter icon. Exactly one launcher icon stays enabled, repaired the moment an update installs. The live percentage is unchanged."
+  "sha256": "abbb7968f1a005653b822af4785d12bccb9e1289d0aa3e23982b1f06e3e0b0b7",
+  "notes": "Settings is now just the centred title, the usage numbers count up, cards slide in, and the update button lights up when a newer build exists."
 }
