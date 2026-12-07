@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "2.2",
+  "versionCode": 5,
+  "versionName": "2.3",
   "apk": "https://github.com/taslim19/ai-meter-android/releases/latest/download/AI-Meter.apk",
-  "sha256": "69260aa8ec4166fa482a4f6d5f1cd234f17cd2cc0653ec36e6c30adaa17d8c40",
-  "notes": "Phone sign-in removed - paste the auth.json from your PC instead. Settings now has Check for updates."
+  "sha256": "3fe1a86ed55dd6e6b9eca40bdf37f41f3b5fbbc7eeac7cfc235a2a6e371f5b7e",
+  "notes": "Sign in with your ChatGPT account \u2014 no files, no pasted tokens. Also: a network check explains a blocked DNS before anything else runs."
 }
