@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "2.3",
+  "versionCode": 6,
+  "versionName": "2.4.0",
   "apk": "https://github.com/taslim19/ai-meter-android/releases/latest/download/AI-Meter.apk",
-  "sha256": "3fe1a86ed55dd6e6b9eca40bdf37f41f3b5fbbc7eeac7cfc235a2a6e371f5b7e",
-  "notes": "Sign in with your ChatGPT account \u2014 no files, no pasted tokens. Also: a network check explains a blocked DNS before anything else runs."
+  "sha256": "10b041752c373c22d8ab7c6a4b83cc2e0f70e3980336e3234d19258566f61cee",
+  "notes": "Sign in with ChatGPT inside the app. If the phone's resolver cannot find auth.openai.com, the app now resolves it over DNS-over-HTTPS and connects to that address with normal certificate checks."
 }
