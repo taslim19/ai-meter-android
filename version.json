@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "2.4.0",
+  "versionCode": 7,
+  "versionName": "2.5.0",
   "apk": "https://github.com/taslim19/ai-meter-android/releases/latest/download/AI-Meter.apk",
-  "sha256": "23d4e6d3f72aa83798b98d1e7d3b6ee6bbe06977f691a9ac0753796815f298a0",
-  "notes": "Sign in with ChatGPT inside the app. If the phone's resolver cannot find auth.openai.com, the app resolves it over DNS-over-HTTPS and connects with normal certificate checks."
+  "sha256": "56ee36e66a773442359350f67c3f994473106eddccbf21d96e105de90b66f25a",
+  "notes": "Usage now reads the live limit numbers (ChatGPT changed where it reports them). Updates download over secure DNS as well, so a filtered resolver no longer blocks them."
 }
