@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "3.2.0",
+  "versionCode": 12,
+  "versionName": "3.3.0",
   "apk": "https://github.com/taslim19/ai-meter-android/releases/latest/download/AI-Meter.apk",
-  "sha256": "93e8c521a278142ce159ca882ee668bdaba0b0119df523329b0c576d916b7b34",
-  "notes": "The launcher icon now shows the exact live percentage for the tightest account, matching the in-app gauge. 101 prebuilt icon levels; the background widget refresh updates the icon too, so it keeps up while the app is closed."
+  "sha256": "fe2c1c2eed94b4b47419a281b590ae13b3b42e0dd04b8567ab550782439ac0e9",
+  "notes": "Fixes the update that left a second AI Meter icon. Exactly one launcher icon stays enabled, repaired the moment an update installs. The live percentage is unchanged."
 }
