@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "3.0.0",
+  "versionCode": 9,
+  "versionName": "3.0.1",
   "apk": "https://github.com/taslim19/ai-meter-android/releases/latest/download/AI-Meter.apk",
-  "sha256": "ff127bb2d519aac5b5efa36d7f8343f2cc084f255f017fce96ba894f79792495",
-  "notes": "Floating bottom bar, real home-screen widget, and the launcher icon now shows live usage."
+  "sha256": "98322afd8d7a080704b5257dd4995e2316e4b942eb333747de0aa7fa5321560e",
+  "notes": "Update no longer freezes. The APK now downloads in the background with a progress readout, falls back to plain HTTPS when the secure-DNS servers are blocked, and opens the Android install prompt instead of returning silently."
 }
